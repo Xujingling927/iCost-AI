@@ -26,9 +26,12 @@ iCost-AI 是一个基于 AI 大模型的智能记账解决方案，提供以下�
 ### 1. iOS 快捷指令使用
 
 #### 安装快捷指令
-1. 在 iOS 设备上打开快捷指令 App
-2. 导入 iCost-AI 快捷指令
-3. 配置 AI 服务 API 密钥和提示词模板
+
+1. 在 iPhone 或 iPad 上打开 [iCost × AI 自动记账 V2.4.1](https://www.icloud.com/shortcuts/92d880eb84924b53b88039484988ad2d)。
+2. 点击「获取快捷指令」，在「快捷指令」App 中选择「添加快捷指令」。
+3. 配置 AI 服务 API 密钥和提示词模板。
+
+> V2.4.1 已停止维护，详见[发布说明](https://www.xujingling.xyz/posts/icost-ai-v24/#获取链接)。
 
 #### 配置提示词
 项目提供两个核心提示词模板：
